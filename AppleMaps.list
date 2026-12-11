@@ -1,0 +1,9 @@
+# Apple Maps 苹果地图代理规则
+# 策略组名称需与你的 Loon 配置完全一致：全球手动策略
+# 本规则仅将匹配到的域名交给代理，不保证切换地图数据提供商或解锁 Look Around。
+
+DOMAIN,gsp-ssl.ls.apple.com,全球手动策略
+DOMAIN,gspe19-ssl.ls.apple.com,全球手动策略
+DOMAIN,gspe12-ssl.ls.apple.com,全球手动策略
+DOMAIN,gspe35-ssl.ls.apple.com,全球手动策略
+DOMAIN,configuration.ls.apple.com,全球手动策略
